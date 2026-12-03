@@ -11,6 +11,10 @@ Deskgram 2 的频道与群组搜索模块适合在还没有现成来源列表时
 
 
 
+## 界面截图
+
+![频道与群组搜索界面](assets/screenshots/search-channels-groups__main__zh.png)
+
 ## 模块简介
 
 | 参数 | 内容 |
